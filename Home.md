@@ -6,7 +6,7 @@ The author has created this repository to make his documents or publications ava
 
 He have benefited a great deal from the open source, academic, and greater technology communities.  As a way to give back and to collaborate with other industry experts, he has made the following documents and publications available to the public under Creative Commons License terms via the following file repositories or 3rd party websites.
 
-He intends to publish his public documents covering a wide range of topics from business strategy, to industry analysis, to market studies, to technical solutions (e.g. software, data, network, hardware, security), to UX, to operation processes, to methodology and best-practices, to computing algorithms.
+He intends to publish his public documents covering a wide range of topics from business strategy, to industry analysis, to market studies, to technical solutions (e.g. software, data, security, network, infrastructure, hardware), to UX, to operation processes, to methodology and best-practices, to computing algorithms.
 
 Feel free to check out his repositories for latest uploaded documents on a regular basis. He will try his best to keep them up to date!
 
