@@ -4,7 +4,7 @@
 
 The author has created this repository to make his documents or publications available to the public under the included Creative Commons License (see LICENCE.txt) and copyright notices (see NOTICE.txt)
 
-He have benefited a great deal from the open source, academic, and greater technology communities.  As a way to give back and to collaborate with other industry experts, he has made the following documents and publications available to the public under Creative Commons License terms via the following file repositories or 3rd party websites.
+He have benefited a great deal from the open source, academic, and greater technology communities.  As a way to give back and to collaborate with other industry experts, he has made the following documents and publications available to the public under Creative Commons License terms and his Copyright Notices via the following file repositories or 3rd party websites.
 
 He intends to publish his public documents covering a wide range of topics from business strategy, to industry analysis, to market studies, to technical solutions (e.g. software, data, security, network, infrastructure, hardware), to UX, to operation processes, to methodology and best-practices, to computing algorithms.
 
@@ -14,6 +14,11 @@ Feel free to check out his repositories for latest uploaded documents on a regul
 ## Requirements
 
 All the licensees must comply with the included Creative Commons License (see LICENSE.txt)
+
+
+# Links to Other Pages
+
+[GitHub Document Repository](https://github.com/kenchan-canuck/ken-public-docs)
 
 
 ## Contact Information
