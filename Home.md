@@ -32,3 +32,4 @@ All the licensees must comply with the included Creative Commons License (see LI
 * Website: https://www.timeleap.com
 * Email: ken@timeleap.com
 * Date Created: July 1, 2018 (Canada National Day)
+* Copyright (c) 2018 Ken Chan, Timeleap Inc.
