@@ -16,7 +16,7 @@ Feel free to check out his repositories for latest uploaded documents on a regul
 All the licensees must comply with the included Creative Commons License (see LICENSE.txt)
 
 
-# Links to Other Pages
+## Links to Other Pages
 
 [GitHub Document Repository](https://github.com/kenchan-canuck/ken-public-docs)
 
