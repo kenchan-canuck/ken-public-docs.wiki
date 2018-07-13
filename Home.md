@@ -1,5 +1,5 @@
 # Welcome to the Ken Chan's Public Documents Wiki!
-
+![](https://www.isc.hbs.edu/Style%20Library/hbs/images/publications-icon.png)
 ## Description
 
 The author has created this repository to make his documents or publications available to the public under the included Creative Commons License (see LICENCE.txt) and copyright notices (see NOTICE.txt)
