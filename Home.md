@@ -18,7 +18,7 @@ All the licensees must comply with the included Creative Commons License (see LI
 
 ## Links to Other Pages
 
-[GitHub Document Repository](https://github.com/kenchan-canuck/ken-public-docs)
+[My Personal Public Document Repsitory on GitHub](https://github.com/kenchan-canuck/ken-public-docs)
 
 [List of Contributors](https://github.com/kenchan-canuck/ken-public-docs/wiki/List-of-Contributors)
 
